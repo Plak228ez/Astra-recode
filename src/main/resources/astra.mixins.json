@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.astra.mixin","compatibilityLevel":"JAVA_21","client":["AspectMixin","ContainerAccessor","ScrollMixin"],"injectors":{"defaultRequire":1}}

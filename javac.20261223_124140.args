@@ -1,0 +1,17 @@
+-proc:none
+-Xmaxerrs
+3000
+-d
+/tmp/jc
+src/main/java/dev/astra/Astra.java
+src/main/java/dev/astra/ui/Gui.java
+src/main/java/dev/astra/ui/AstraScreen.java
+src/main/java/dev/astra/ui/Hud.java
+src/main/java/dev/astra/ui/MainMenu.java
+src/main/java/dev/astra/ui/HudEditor.java
+src/main/java/dev/astra/ui/Draw.java
+src/main/java/dev/astra/Module.java
+src/main/java/dev/astra/Modules.java
+src/main/java/dev/astra/Features.java
+src/main/java/dev/astra/Config.java
+src/main/java/dev/astra/DiscordRpc.java
